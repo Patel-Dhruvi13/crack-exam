@@ -1,0 +1,1161 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- Bootstrap CSS -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC"
+      crossorigin="anonymous"
+    />
+    <!--design css-->
+    <link
+      rel="stylesheet"
+      href="https://unpkg.com/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://unpkg.com/bs-brain@2.0.4/components/heroes/hero-3/assets/css/hero-3.css"
+    />
+    <!--own css-->
+    <link rel="stylesheet" href="public/css/index.css" />
+    <link rel="stylesheet" href="public/css/exam.css" />
+    <link rel="stylesheet" href="public/css/test.css" />
+    <link rel="stylesheet" href="public/css/qns.css" />
+    <!-- font-family -->
+    <!--font 1-->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Athiti:wght@200;300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <!--font 2-->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <!--font 3-->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Red+Hat+Text:ital,wght@0,300..700;1,300..700&display=swap"
+      rel="stylesheet"
+    />
+    <!--for icon-->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
+      integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
+    <style>
+      ul {
+        display: flex;
+        flex-wrap: wrap;
+      }
+      li {
+        width: 20%;
+        padding: 0 0 20px;
+      }
+
+      .qns-number p {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 35px;
+        width: 35px;
+        border: 1px solid #868686;
+        border-radius: 100px;
+      }
+      .qns_status {
+        display: inline-block;
+        align-items: center;
+        margin: 5px 0;
+        width: 45%;
+      }
+      .status-circle {
+        width: 15px;
+        height: 15px;
+        border-radius: 50%;
+        display: inline-block;
+        margin-right: 10px;
+      }
+      .status-answered {
+        background-color: green;
+      }
+      .status-not-answered {
+        background-color: red;
+      }
+      .status-review {
+        background-color: orangered;
+      }
+      .status-not-visited {
+        background-color: lightgray;
+      }
+        
+    </style>
+    <title>Project</title>
+  </head>
+  <body>
+    <!-------head Section---------->
+    <div class="container my-4" style="background-color: #d0ccf3">
+      <header>
+        <h3 class="display-4 fw-bold text-center">
+          Test >> Test-1 : General knowledge    
+        </h3>
+      </header>
+    </div>
+    <div class="b-example-divider"></div>
+
+    <div class="container">
+      <div class="row">
+        <div class="col-8">
+          <!-------------Qns 1--------------->
+          <!--temp-->
+          <input type="hidden" id="hfd_qst_no" value="1" />
+          <div
+            class="gk_test"
+            id="qns-1"
+            data-target="qnst"
+            data-attribute="q1"
+          >
+            <h4 class="display-5">Qnestion : 1</h4>
+            <p class="fs-4">
+              <strong
+                >What is the capital of India?</strong
+              >
+            </p>
+            <form class="quizForm">
+              <div class="form-check custom_radio">
+                <input
+                  class="form-check-input"
+                  type="radio"         
+                  name="ans"
+                  id="option1"
+                  value="Mumbai"           
+                />
+                <label class="form-check-label" for="option1">Mumbai</label>
+              </div>
+              <div class="form-check custom_radio">
+                <input
+                  class="form-check-input"            
+                  type="radio"
+                  name="ans"
+                  id="option2"
+                  value="Kolkata"
+                />
+                <label class="form-check-label" for="option2">Kolkata</label>
+              </div>
+              <div class="form-check custom_radio">
+                <input
+                  class="form-check-input"
+                  type="radio"
+                  name="ans"
+                  id="option3"
+                  value="New Delhi"
+                />
+                <label class="form-check-label" for="option3">New Delhi</label>
+              </div>
+              <div class="form-check custom_radio">
+                <input
+                  class="form-check-input"
+                  type="radio"
+                  name="ans"
+                  id="option4"
+                  value="Bengaluru"
+                />
+                <label class="form-check-label" for="option4">Bengaluru</label>
+              </div>
+            </form>
+          </div>
+          <!----------qns 2------------------>
+          <input type="hidden" id="hfd_qst_no" value="2" />
+          <div
+            class="gk_test"
+            id="qns-2"
+            data-target="qnst"
+            data-attribute="q2"
+          >
+            <h4 class="display-5">Qnestion : 2</h4>
+            <p class="fs-4">
+              <strong>Which of the following is the oldest Veda?</strong>
+            </p>
+            <form class="quizForm">
+              <div class="form-check">
+                <input
+                  class="form-check-input"
+                  type="radio"
+                  name="ans"
+                  id="option1"
+                  value="Rigveda"
+                />
+                <label class="form-check-label" for="option1">Rigveda</label>
+              </div>
+              <div class="form-check">
+                <input
+                  class="form-check-input"
+                  type="radio"
+                  name="ans"
+                  id="option2"
+                  value="Samveda"
+                />
+                <label class="form-check-label" for="option2">Samveda</label>
+              </div>
+              <div class="form-check">
+                <input
+                  class="form-check-input"
+                  type="radio"
+                  name="ans"
+                  id="option3"
+                  value="Yajurveda"
+                />
+                <label class="form-check-label" for="option3">Yajurveda</label>
+              </div>
+              <div class="form-check">
+                <input
+                  class="form-check-input"
+                  type="radio"
+                  name="ans"
+                  id="option4"
+                  value="Atharvaveda"
+                />
+                <label class="form-check-label" for="option4"
+                  >Atharvaveda</label
+                >
+              </div>
+            </form>
+          </div>
+          <!-------------Qns 3--------------->
+          <!--temp-->
+          <input type="hidden" id="hfd_qst_no" value="3" />
+          <div
+            class="gk_test"
+            id="qns-3"
+            data-target="qnst"
+            data-attribute="q3"
+          >
+            <h4 class="display-5">Qnestion : 3</h4>
+            <p class="fs-4">
+              <strong
+                >The 'Quit India Movement' was launched in which year?</strong
+              >
+            </p>
+            <form class="quizForm">
+              <div class="form-check">
+                <input
+                  class="form-check-input"
+                  type="radio"
+                  name="ans"
+                  id="option1"
+                  value="1939"
+                />
+                <label class="form-check-label" for="option1">1939</label>
+              </div>
+              <div class="form-check">
+                <input
+                  class="form-check-input"
+                  type="radio"
+                  name="ans"
+                  id="option2"
+                  value="1940"
+                />
+                <label class="form-check-label" for="option2">1940</label>
+              </div>
+              <div class="form-check">
+                <input
+                  class="form-check-input"
+                  type="radio"
+                  name="ans"
+                  id="option3"
+                  value="1942"
+                />
+                <label class="form-check-label" for="option3">1942</label>
+              </div>
+              <div class="form-check">
+                <input
+                  class="form-check-input"
+                  type="radio"
+                  name="ans"
+                  id="option4"
+                  value="1945"
+                />
+                <label class="form-check-label" for="option4">1945</label>
+              </div>
+            </form>
+          </div>
+          <!----------qns 4------------------>
+          <input type="hidden" id="hfd_qst_no" value="4" />
+          <div
+            class="gk_test"
+            id="qns-4"
+            data-target="qnst"
+            data-attribute="q4"
+          >
+            <h4 class="display-5">Qnestion : 4</h4>
+            <p class="fs-4">
+              <strong>Who was the first Indian to win a Nobel Prize?</strong>
+            </p>
+            <form class="quizForm">
+              <div class="form-check">
+                <input
+                  class="form-check-input"
+                  type="radio"
+                  name="ans"
+                  id="option1"
+                  value="C.V. Raman"
+                />
+                <label class="form-check-label" for="option1">C.V. Raman</label>
+              </div>
+              <div class="form-check">
+                <input
+                  class="form-check-input"
+                  type="radio"
+                  name="ans"
+                  id="option2"
+                  value="Rabindranath Tagore"
+                />
+                <label class="form-check-label" for="option2"
+                  >Rabindranath Tagore</label
+                >
+              </div>
+              <div class="form-check">
+                <input
+                  class="form-check-input"
+                  type="radio"
+                  name="ans"
+                  id="option3"
+                  value="Amartya Sen"
+                />
+                <label class="form-check-label" for="option3"
+                  >Amartya Sen</label   
+                >
+              </div>
+              <div class="form-check">
+                <input
+                  class="form-check-input"
+                  type="radio"
+                  name="ans"
+                  id="option4"
+                  value="Mother Teresa"
+                />
+                <label class="form-check-label" for="option4"
+                  >Mother Teresa</label
+                >
+              </div>
+            </form>
+          </div>
+          <!----------qns 5------------------>
+          <input type="hidden" id="hfd_qst_no" value="5" />
+          <div
+            class="gk_test"
+            id="qns-5"
+            data-target="qnst"
+            data-attribute="q5"
+          >
+            <h4 class="display-5">Qnestion : 5</h4>
+            <p class="fs-4">
+              <strong
+                >Who among the following is known as the ‘Father of the Indian
+                Constitution’?</strong
+              >
+            </p>
+            <form class="quizForm">
+              <div class="form-check">
+                <input
+                  class="form-check-input"
+                  type="radio"
+                  name="ans"
+                  id="option1"
+                  value="Mahatma Gandhi"
+                />
+                <label class="form-check-label" for="option1">  
+                  Mahatma Gandhi</label
+                >
+              </div>
+              <div class="form-check">
+                <input
+                  class="form-check-input"
+                  type="radio"
+                  name="ans"
+                  id="option2"
+                  value=" Jawaharlal Nehru"
+                />
+                <label class="form-check-label" for="option2"></label>
+                  Jawaharlal Nehru</label
+                >
+              </div>
+              <div class="form-check">
+                <input
+                  class="form-check-input"
+                  type="radio"
+                  name="ans"
+                  id="option3"
+                  value="B.R. Ambedkar"/>
+                <label class="form-check-label" for="option3"
+                  >B.R. Ambedkar</label
+                >
+              </div>
+              <div class="form-check">
+                <input
+                  class="form-check-input"
+                  type="radio"
+                  name="ans"
+                  id="option4"
+                  value="Sardar Vallabhbhai Patel"
+                />
+                <label class="form-check-label" for="option4"
+                  >Sardar Vallabhbhai Patel</label
+                >
+              </div>
+            </form>
+          </div>
+          <!-------------Qns 6--------------->
+          <input type="hidden" id="hfd_qst_no" value="6" />
+          <div
+            class="gk_test"
+            id="qns-6"
+            data-target="qnst"
+            data-attribute="q6"
+          >
+            <h4 class="display-5">Qnestion : 6</h4>
+            <p class="fs-4">
+              <strong
+                >What is the largest ocean on Earth?</strong
+              >
+            </p>
+            <form class="quizForm">
+              <div class="form-check">
+                <input
+                  class="form-check-input"
+                  type="radio"
+                  name="ans"
+                  id="option1"
+                  value="Atlantic Ocean"
+                />
+                <label class="form-check-label" for="option1">Atlantic Ocean</label>
+              </div>
+              <div class="form-check">
+                <input
+                  class="form-check-input"
+                  type="radio"
+                  name="ans"
+                  id="option2"
+                  value="Indian Ocean"
+                />
+                <label class="form-check-label" for="option2">Indian Ocean</label>
+              </div>
+              <div class="form-check">
+                <input
+                  class="form-check-input"
+                  type="radio"
+                  name="ans"
+                  id="option3"
+                  value=" Arctic Ocean"
+                />
+                <label class="form-check-label" for="option3"> Arctic Ocean</label>
+              </div>
+              <div class="form-check">
+                <input
+                  class="form-check-input"
+                  type="radio"
+                  name="ans"
+                  id="option4"
+                  value="Pacific Ocean"
+                />
+                <label class="form-check-label" for="option4">Pacific Ocean</label>
+              </div>
+            </form>
+          </div>
+          <!----------qns 7------------------>
+          <input type="hidden" id="hfd_qst_no" value="7" />
+          <div
+            class="gk_test"
+            id="qns-7"
+            data-target="qnst"
+            data-attribute="q7"
+          >
+            <h4 class="display-5">Qnestion : 7</h4>
+            <p class="fs-4">
+              <strong>Who is the first Indian to travel in space?</strong>
+            </p>
+            <form class="quizForm">
+              <div class="form-check">
+                <input
+                  class="form-check-input"
+                  type="radio"
+                  name="ans"
+                  id="option1"
+                  value="Rakesh Sharma"
+                />
+                <label class="form-check-label" for="option1">Rakesh Sharma</label>
+              </div>
+              <div class="form-check">
+                <input
+                  class="form-check-input"
+                  type="radio"
+                  name="ans"
+                  id="option2"
+                  value="Kalpana Chawla"
+                />
+                <label class="form-check-label" for="option2">Kalpana Chawla</label>
+              </div>
+              <div class="form-check">
+                <input
+                  class="form-check-input"
+                  type="radio"
+                  name="ans"
+                  id="option3"
+                  value="Sunita Williams"
+                />
+                <label class="form-check-label" for="option3">Sunita Williams</label>
+              </div>
+              <div class="form-check">
+                <input
+                  class="form-check-input"
+                  type="radio"
+                  name="ans"
+                  id="option4"
+                  value=" Yuri Gagarin"
+                />
+                <label class="form-check-label" for="option4"
+                  > Yuri Gagarin</label
+                >
+              </div>
+            </form>
+          </div>
+          <!-------------Qns 8--------------->
+          <input type="hidden" id="hfd_qst_no" value="8" />
+          <div
+            class="gk_test"
+            id="qns-8"
+            data-target="qnst"
+            data-attribute="q8"
+          >
+            <h4 class="display-5">Qnestion : 8</h4>
+            <p class="fs-4">
+              <strong
+                >Which Indian city is known as the "Silicon Valley of India"?</strong
+              >
+            </p>
+            <form class="quizForm">
+              <div class="form-check">
+                <input
+                  class="form-check-input"
+                  type="radio"
+                  name="ans"
+                  id="option1"
+                  value="Hyderabad"
+                />
+                <label class="form-check-label" for="option1">Hyderabad</label>
+              </div>
+              <div class="form-check">
+                <input
+                  class="form-check-input"
+                  type="radio"
+                  name="ans"
+                  id="option2"
+                  value="Chennai"
+                />
+                <label class="form-check-label" for="option2">Chennai</label>
+              </div>
+              <div class="form-check">
+                <input
+                  class="form-check-input"
+                  type="radio"
+                  name="ans"
+                  id="option3"
+                  value="Bengaluru"
+                />
+                <label class="form-check-label" for="option3">Bengaluru</label>
+              </div>
+              <div class="form-check">
+                <input
+                  class="form-check-input"
+                  type="radio"
+                  name="ans"
+                  id="option4"
+                  value="Pune"
+                />
+                <label class="form-check-label" for="option4">Pune</label>
+              </div>
+            </form>
+          </div>
+          <!----------qns 9------------------>
+          <input type="hidden" id="hfd_qst_no" value="9" />
+          <div
+            class="gk_test"
+            id="qns-9"
+            data-target="qnst"
+            data-attribute="q9"
+          >
+            <h4 class="display-5">Qnestion : 9</h4>
+            <p class="fs-4">
+              <strong>Which state is known as the "Land of Five Rivers"?</strong>
+            </p>
+            <form class="quizForm">
+              <div class="form-check">
+                <input
+                  class="form-check-input"
+                  type="radio"
+                  name="ans"
+                  id="option1"
+                  value="Punja"
+                />
+                <label class="form-check-label" for="option1">Punjab</label>
+              </div>
+              <div class="form-check">
+                <input
+                  class="form-check-input"
+                  type="radio"
+                  name="ans"
+                  id="option2"
+                  value="Haryana"
+                />
+                <label class="form-check-label" for="option2"
+                  >Haryana</label
+                >
+              </div>
+              <div class="form-check">
+                <input
+                  class="form-check-input"
+                  type="radio"
+                  name="ans"
+                  id="option3"
+                  value="Rajasthan"
+                />
+                <label class="form-check-label" for="option3"
+                  >Rajasthan</label
+                >
+              </div>
+              <div class="form-check">
+                <input
+                  class="form-check-input"
+                  type="radio"
+                  name="ans"
+                  id="option4"
+                  value="Uttar Pradesh"
+                />
+                <label class="form-check-label" for="option4"
+                  >Uttar Pradesh</label
+                >
+              </div>
+            </form>
+          </div>
+          <!----------qns 10------------------>
+          <input type="hidden" id="hfd_qst_no" value="10" />
+          <div
+            class="gk_test"
+            id="qns-10"
+            data-target="qnst"
+            data-attribute="q10"
+          >
+            <h4 class="display-5">Qnestion : 10</h4>
+            <p class="fs-4">
+              <strong
+                >Who was the first Prime Minister of India?</strong
+              >
+            </p>
+            <form class="quizForm">
+              <div class="form-check">
+                <input
+                  class="form-check-input"
+                  type="radio"
+                  name="ans"
+                  id="option1"
+                  value="Mahatma Gandhi"
+                />
+                <label class="form-check-label" for="option1">
+                  Mahatma Gandhi</label
+                >
+              </div>
+              <div class="form-check">
+                <input
+                  class="form-check-input"
+                  type="radio"
+                  name="ans"
+                  id="option2"
+                  value=" Jawaharlal Nehru"
+                />
+                <label class="form-check-label" for="option2">
+                  Jawaharlal Nehru</label
+                >
+              </div>
+              <div class="form-check">
+                <input
+                  class="form-check-input"
+                  type="radio"
+                  name="ans"
+                  id="option3"
+                  value="B.R. Ambedkar"/>
+                <label class="form-check-label" for="option3"
+                  >B.R. Ambedkar</label
+                >
+              </div>
+              <div class="form-check">
+                <input
+                  class="form-check-input"
+                  type="radio"
+                  name="ans"
+                  id="option4"
+                  value="Sardar Vallabhbhai Patel"
+                />
+                <label class="form-check-label" for="option4"
+                  >Sardar Vallabhbhai Patel</label
+                >
+              </div>
+            </form>
+          </div>
+<!----------qns 11------------------>
+         <input type="hidden" id="hfd_qst_no" value="11" />
+         <div
+                 class="gk_test"
+                 id="qns-11"
+                 data-target="qnst"
+                 data-attribute="q11"
+                    >
+               <h4 class="display-5">Qnestion : 11</h4>
+               <p class="fs-4">
+                 <strong
+                   >Which river is the longest in India?</strong  
+                    >
+               </p>
+               <form class="quizForm">
+                 <div class="form-check">
+                   <input
+                      class="form-check-input"
+                       type="radio"
+                       name="ans"
+                       id="option1"   
+                       value="Ganga"
+                          />
+                          <label class="form-check-label" for="option1">
+                            Ganga</label
+                          >
+                 </div>
+                 <div class="form-check">
+                   <input
+                     class="form-check-input"
+                     type="radio"
+                     name="ans"
+                     id="option2"
+                     value=" Yamuna"
+                       />
+                          <label class="form-check-label" for="option2">Yamuna</label
+                          >
+                 </div>
+                 <div class="form-check">
+                    <input
+                      class="form-check-input"
+                       type="radio"
+                       name="ans"
+                       id="option3"
+                       value="Brahmaputra"
+                       />
+                          <label class="form-check-label" for="option3"
+                            > Brahmaputra</label
+                          >
+                        </div>
+                        <div class="form-check">
+                          <input
+                            class="form-check-input"
+                            type="radio"
+                            name="ans"
+                            id="option4"
+                            value="Godavari"
+                          />
+                          <label class="form-check-label" for="option4"
+                            > Godavari</label
+                          >
+                        </div>
+                      </form>
+          </div>
+<!-------------Qns 12--------------->
+          <input type="hidden" id="hfd_qst_no" value="12" />
+          <div
+            class="gk_test"
+            id="qns-12"
+            data-target="qnst"
+            data-attribute="q12"
+          >
+            <h4 class="display-5">Qnestion : 12</h4>
+            <p class="fs-4">
+              <strong
+                >The Preamble to the Constitution of India was inspired by the
+                preamble of which country?</strong
+              >
+            </p>
+            <form class="quizForm">
+              <div class="form-check">
+                <input
+                  class="form-check-input"
+                  type="radio"
+                  name="ans"
+                  id="option1"
+                  value="USA"
+                />
+                <label class="form-check-label" for="option1">USA</label>
+              </div>
+              <div class="form-check">
+                <input
+                  class="form-check-input"
+                  type="radio"
+                  name="ans"
+                  id="option2"
+                  value="UK"
+                />
+                <label class="form-check-label" for="option2">UK</label>
+              </div>
+              <div class="form-check">
+                <input
+                  class="form-check-input"
+                  type="radio"
+                  name="ans"
+                  id="option3"
+                  value="Canada"
+                />
+                <label class="form-check-label" for="option3">Canada</label>
+              </div>
+              <div class="form-check">
+                <input
+                  class="form-check-input"
+                  type="radio"
+                  name="ans"
+                  id="option4"
+                  value="Australia"
+                />
+                <label class="form-check-label" for="option4">Australia</label>
+              </div>
+            </form>
+          </div>
+<!-------------Qns 13--------------->
+          <input type="hidden" id="hfd_qst_no" value="13" />
+          <div
+              class="gk_test"
+              id="qns-13"
+             data-target="qnst"
+             data-attribute="q13"
+          >
+          <h4 class="display-5">Qnestion : 13</h4>
+          <p class="fs-4">
+          <strong
+           >Who wrote the national anthem of India?</strong
+          >
+          </p>
+          <form class="quizForm">
+          <div class="form-check">
+          <input
+           class="form-check-input"
+           type="radio"
+           name="ans"
+           id="option1"
+           value="Rabindranath Tagore"
+          />
+         <label class="form-check-label" for="option1">Rabindranath Tagore</label>
+         </div>
+         <div class="form-check">
+          <input
+            class="form-check-input"
+            type="radio"
+            name="ans"
+           id="option2"
+           value=" Bankim Chandra Chatterjee"
+         />
+         <label class="form-check-label" for="option2"> Bankim Chandra Chatterjee</label>
+         </div>
+        <div class="form-check">
+         <input
+           class="form-check-input"
+           type="radio"
+           name="ans"
+           id="option3"
+           value="Sarojini Naidu"
+         />
+          <label class="form-check-label" for="option3">Sarojini Naidu</label>
+          </div>
+         <div class="form-check">
+         <input
+            class="form-check-input"
+           type="radio"
+           name="ans"
+           id="option4"
+           value="Subramania Bharati"
+         />
+          <label class="form-check-label" for="option4">Subramania Bharati</label>
+          </div>
+         </form>
+         </div>
+<!-------------Qns 14--------------->
+         <input type="hidden" id="hfd_qst_no" value="14" />
+            <div
+             class="gk_test"
+             id="qns-14"
+             data-target="qnst"
+             data-attribute="q14"
+            >
+         <h4 class="display-5">Qnestion : 14</h4>
+         <p class="fs-4">
+         <strong>Which Indian state is the largest by area?</strong>
+         </p>
+          <form class="quizForm">
+          <div class="form-check">
+          <input
+            class="form-check-input"
+           type="radio"
+           name="ans"
+            id="option1"
+           value="Maharashtra"
+         />
+         <label class="form-check-label" for="option1">Maharashtra</label>
+         </div>
+         <div class="form-check">
+         <input
+           class="form-check-input"
+           type="radio"
+           name="ans"
+           id="option2"
+           value="Madhya Pradesh"
+         />
+         <label class="form-check-label" for="option2">Madhya Pradesh</label>
+         </div>
+         <div class="form-check"> 
+         <input
+          class="form-check-input"
+          type="radio"
+          name="ans"
+          id="option3"
+          value="Rajasthan"
+         />
+         <label class="form-check-label" for="option3">Rajasthan</label>
+         </div>
+         <div class="form-check">
+         <input
+           class="form-check-input"
+           type="radio"
+           name="ans"
+           id="option4"
+           value="Australia"
+          />
+         <label class="form-check-label" for="option4">Australia</label>
+         </div>
+     </form>
+            </div>
+<!-------------Qns 15--------------->
+          <input type="hidden" id="hfd_qst_no" value="15" />
+          <div
+            class="gk_test"
+            id="qns-15"
+           data-target="qnst"
+           data-attribute="q15"
+          >
+         <h4 class="display-5">Qnestion : 15</h4>
+         <p class="fs-4">
+         <strong>In which year did India gain independence?</strong>
+         </p>
+         <form class="quizForm">
+           <div class="form-check">
+             <input
+                class="form-check-input"
+                type="radio"
+               name="ans"
+               id="option1"
+               value="1940"
+             />
+             <label class="form-check-label" for="option1">1940</label>
+           </div>
+           <div class="form-check">
+             <input
+                class="form-check-input"
+               type="radio"
+               name="ans"
+               id="option2"
+               value="1950"
+               />
+             <label class="form-check-label" for="option2">1950</label>
+           </div>
+           <div class="form-check">
+             <input
+               class="form-check-input"
+               type="radio"
+               name="ans"
+               id="option3"
+               value="1945"
+              />
+           <label class="form-check-label" for="option3">1945</label>
+           </div>
+           <div class="form-check">
+           <input
+               class="form-check-input"  
+               type="radio"
+               name="ans"
+               id="option4"
+              value="1947"/>
+           <label class="form-check-label" for="option4">1947</label>
+           </div>
+         </form>
+       </div>        
+     </div>
+       <div class="col-4 border border-4 mb-4 mt-2">
+          <div class="timer pt-2 text-center">Time Remaining : 00:14:59</div>
+          <hr />
+          <div class="qns-number">
+            <ul class="" style="list-style-type: none">
+              <li><p>1</p></li>
+              <li><p>2</p></li>
+              <li><p>3</p></li>
+              <li><p>4</p></li>
+              <li><p>5</p></li>
+              <li><p>6</p></li>
+              <li><p>7</p></li>
+              <li><p>8</p></li>
+              <li><p>9</p></li>
+              <li><p>10</p></li>
+              <li><p>11</p></li>
+              <li><p>12</p></li>
+              <li><p>13</p></li>
+              <li><p>14</p></li>
+              <li><p>15</p></li>
+            </ul>
+          </div>
+          <div class="qns_status">
+            <span class="status-circle status-answered"></span> Answered
+          </div>
+          <div class="qns_status">
+            <span class="status-circle status-not-answered"></span>Not-Answered
+          </div>
+          <div class="qns_status">
+            <span class="status-circle status-review"></span> Mark for Review
+          </div>
+          <div class="qns_status">
+            <span class="status-circle status-not-visited"></span> Not Visited
+          </div>
+          <button class="btn btn-2 m-2 w-100">Finish Test</button>
+        </div>
+      </div>
+    </div>
+
+    <!---------------qns_status----------------->
+    <div class="container bg-light">
+      <div class="row">
+        <div class="col-8">
+          <div class="d-flex justify-content-center align-items-center">
+            <button
+              class="btn btn-2 m-2"
+              id="btn_previous"
+              data-target="question_navigation"     
+              data-attribute="previous"              
+            >
+              BACK
+            </button>
+            <span style="align-items: center">1 of 15</span>
+            <button
+              class="btn btn-2 m-2"
+              id="btn_next"
+              data-target="question_navigation"
+              data-attribute="next"
+            >
+              NEXT
+            </button>   
+            <button class="btn btn-2 m-2">Mark For Review</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!--footer-->
+    <!-- 
+    <svg
+      xmlns="http://www.w3.org/2000/svg"
+      class="color-bar-footer"
+      width="100%"
+      height="3"
+      viewBox="0 0 1441 3"
+      preserveAspectRatio="none"
+    >
+      <g fill="none" fill-rule="evenodd">
+        <rect width="144" height="3" fill="#0B88C3"></rect>
+        <rect width="144" height="3" x="144" fill="#00D377"></rect>
+        <rect width="144" height="3" x="288" fill="#00B950"></rect>
+        <rect width="144" height="3" x="432" fill="#FFD247"></rect>
+        <rect width="144" height="3" x="576" fill="#FF9800"></rect>
+        <rect width="144" height="3" x="720" fill="#FF464F"></rect>
+        <rect width="144" height="3" x="864" fill="#FF82B3"></rect>
+        <rect width="144" height="3" x="1008" fill="#FF4385"></rect>
+        <rect width="144" height="3" x="1152" fill="#A47DCC"></rect>
+        <rect width="145" height="3" x="1296" fill="#875BB5"></rect>
+      </g>
+    </svg>
+    <footer class="container-fluid" style="background-color: #acacac">
+      <div class="container">
+        <ul class="list-group flex-row px-5 py-3" style="list-style-type: none">
+          <li class="list-item px-2">
+            <i class="fa-brands fa-facebook fa-beat fa-lg"></i> Facebook
+          </li>
+          <li class="list-item px-2">
+            <i class="fa-brands fa-instagram fa-beat fa-lg"></i> Instagram
+          </li>
+          <li class="list-item px-2">
+            <i class="fa-brands fa-linkedin fa-beat fa-lg"></i> Linkedin
+          </li>
+        </ul>
+        <p class="px-5">© 2026 CrackExam, All rigths are reserved.</p>
+      </div>
+       <p class="float-end"><a href="#"><i class="fa-solid fa-angles-up fa-bounce fa-2xl"></i></a></p> -->
+    <!--- </footer> -->
+    <!-- Bootstrap js-->
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+      crossorigin="anonymous"
+    ></script> 
+    <script
+      src="https://code.jquery.com/jquery-3.7.1.js"
+      integrity="sha256-eKhayi8LEQwp4NKxN+CfCh+3qOVUtJn3QNZ0TciWLP4="
+      crossorigin="anonymous"
+    ></script>
+    <script>
+      $(document).ready(function () {
+        $(".gk_test").hide();
+        $("#qns-1").show();
+
+        $("#btn_next").click(function () {
+          var current_qns = parseInt($("#hfd_qst_no").val());
+          //alert(current_qns);
+          let next_qns = 0;
+          next_qns = current_qns + 1;
+          //alert(next_qns);
+          $("#hfd_qst_no").val(next_qns);
+          $(".gk_test").hide();
+          if (next_qns == 16) {
+            $("#qns-15").show();
+            alert("No more qns available");
+          } else {
+            $("#qns-" + next_qns).show();
+          }
+        });
+        $("#btn_previous").click(function () {
+          var current_qns = parseInt($("#hfd_qst_no").val());
+          // alert(current_qns);
+          let pre_qns;
+          pre_qns = current_qns - 1;
+          // alert(pre_qns);
+          $("#hfd_qst_no").val(pre_qns);
+          $(".gk_test").hide();
+          if (pre_qns == 0) {
+            $("#qns-1").show();
+            alert("no more back");
+          } else {
+            $("#qns-" + pre_qns).show();
+          }
+        });
+      });
+    </script>
+  </body>
+</html>

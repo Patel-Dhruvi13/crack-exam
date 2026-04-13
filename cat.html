@@ -1,0 +1,536 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- Bootstrap CSS -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC"
+      crossorigin="anonymous"
+    />
+    <!--design css-->
+    <link
+      rel="stylesheet"
+      href="https://unpkg.com/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://unpkg.com/bs-brain@2.0.4/components/heroes/hero-3/assets/css/hero-3.css"
+    />
+    <!--own css-->
+    <link rel="stylesheet" href="public/css/index.css" />
+    <link rel="stylesheet" href="public/css/exam.css" />
+    <link rel="stylesheet" href="public/css/cat.css" />
+    <!-- font-family -->
+    <!--font 1-->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Athiti:wght@200;300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <!--font 2-->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <!--font 3-->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Red+Hat+Text:ital,wght@0,300..700;1,300..700&display=swap"
+      rel="stylesheet"
+    />
+    <!--for icon-->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
+      integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
+    <title>Project</title>
+  </head>
+  <body>
+    <!--Header-->
+    <div class="container">
+      <header
+        class="d-flex flex-wrap align-items-center justify-content-center py-3 mb-4 index-design"
+      >
+        <a
+          href="index.html"
+          class="d-flex align-items-center col-md-3 mb-2 mb-md-0 text-dark text-decoration-none"
+        >
+          <img src="logo-no-background.png" style="width: 200px" />
+        </a>
+
+        <ul class="nav col-12 col-md-auto mb-2 justify-content-center mb-md-0">
+          <li>
+            <a href="index.html" class="nav-link px-2 link-dark active">Home</a>
+          </li>
+          <li>
+            <a href="exam.html" class="nav-link px-2 link-dark">Exam</a>
+          </li>
+          <li>
+            <a href="resources.html" class="nav-link px-2 link-dark"
+              >Resources</a
+            >
+          </li>
+          <li>
+            <a href="current.html" class="nav-link px-2 link-dark"
+              >Current Affairs</a
+            >
+          </li>
+          <li>
+            <a href="about.html" class="nav-link px-2 link-dark">About</a>
+          </li>
+        </ul>
+
+        <div class="col-md-3 text-end">
+          <button
+            type="button"
+            class="btn me-2 btn-1"
+            data-bs-toggle="modal"
+            data-bs-target="#login-btn"
+          >
+            Login
+          </button>
+          <button
+            type="button"
+            class="btn btn-2"
+            data-bs-toggle="modal"
+            data-bs-target="#signup-btn"
+          >
+            Sign-up
+          </button>
+        </div>
+      </header>
+    </div>
+    <div class="bg-image box-bg d-flex align-items-center">
+      <div class="container box-bg-index py-5 mt-5">
+        <div class="row">
+          <div class="col-xs-12">
+            <h2 class="display-4 fw-bold text-center" style="color: #fff">
+              Exam Guide:CAT
+            </h2>
+            <p class="fw-bold text-center" style="color: #fff">
+              Your Comprehensive Resource for CAT Exam Preparation
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!--header 2-->
+    <section class="header-2 position-sticky top-0 border-bottom border-2" style="background-color: #fff;">
+    <div class="container py-3">
+      <div class="row">
+        <div class="col-12">
+          <ul class="nav justify-content-center">
+            <li class="nav-item">
+              <a class="nav-link link-dark" href="#intro">Introduction</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link link-dark" href="#exam-pattern">Exam Pattern</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link link-dark" href="#eligibility">Eligibility</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link link-dark" href="#syllabus">Syllabus</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link link-dark" href="#recommended-books">Books</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link link-dark" href="#faq">FAQs</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+    <!-- Introduction Section -->
+    <section id="introduction" class="py-4">
+      <div class="container">
+        <div class="row my-4">
+          <div class="col-6 d-flex flex-column justify-content-center">
+            <h2 class="section-title">Welcome to the CAT Exam Guide</h2>
+            <p>
+              The Common Admission Test (CAT) is a highly competitive
+              national-level entrance exam conducted in India for admission to
+              postgraduate management programs offered by the Indian Institutes
+              of Management (IIMs) and various other top business schools. The
+              CAT exam evaluates a candidate's skills in Quantitative Ability
+              (QA), Data Interpretation & Logical Reasoning (DILR), and Verbal
+              Ability & Reading Comprehension (VARC). This guide provides
+              essential information to help you prepare effectively for the CAT
+              exam.
+            </p>
+          </div>
+          <div class="col-6">
+            <img
+              src="cat-1.png"
+              style="
+                height: 300px;
+                width: 550px;
+                box-shadow: 2px 1px 9px rgb(0 0 0 / 11%);
+                border-radius: 10px;
+              "
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Exam Pattern Section -->
+    <section id="exam-pattern" class="py-4">
+      <div class="container">
+        <h3 class="display-6 fw-bold text-center mb-5">CAT Exam Pattern</h3>
+        <div class="row gy-3">
+          <div class="col-4">
+            <div class="p-4 cat-pattern-box">
+              <h4 class="fw-bold text-start">Mode of Examination:</h4>
+              <p class="text-start">CAT is conducted in an online mode as a computer-based test (CBT).</p>
+            </div>
+          </div>
+          <div class="col-4">
+            <div class="p-4 cat-pattern-box">
+              <h4 class="fw-bold text-start">Duration:</h4>
+              <p class="text-start">The exam duration is 2 hours (120 minutes).</p>
+            </div>
+          </div>
+          <div class="col-4">
+            <div class="p-4 cat-pattern-box">
+              <h4 class="fw-bold text-start">Number of Questions:</h4>
+              <p class="text-start">The exam typically consists of 66 questions.</p>
+            </div>
+          </div>
+          
+          </div>
+          <div class="row pt-4 d-flex justify-content-center">
+            <div class="col-4">
+              <div class="p-4 cat-pattern-box2">
+                <h4 class="fw-bold text-start">Number of Sections:</h4>
+                <p class="text-start">The exam consists of three sections: Verbal Ability & Reading
+                  Comprehension (VARC), Data Interpretation & Logical Reasoning
+                  (DILR), and Quantitative Ability (QA).</p>
+               </div>
+             </div>
+            <div class="col-4">
+              <div class="p-4 cat-pattern-box2">
+                <h4 class="fw-bold text-start">Marking Scheme:</h4>
+                <p class="text-start">For each correct answer, candidates are awarded 3 marks. For each
+                  incorrect answer in the MCQs, 1 mark is deducted (negative
+                  marking).</p>
+              </div>
+            </div>
+          </div>
+      </div>
+    </section>
+
+    <!-- Eligibility Criteria Section -->
+    <section id="eligibility" class="py-4">
+      <div class="container pt-5">
+        <h3 class="display-6 fw-bold text-center mb-5">Eligibility Criteria</h3>
+        <div class="row g-5">
+          <div class="col-3">
+            <div class="criteria-box d-flex align-items-center justify-content-center">
+              <div style="font-size: 25px;"><i class="fa-duotone fa-solid fa-passport fa-2xl"></i></div>
+              <div class="text end ps-2">
+                <span class="fw-bold">Nationality</span>
+                <p class="mb-0">Indian & any</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-3">
+            <div class="criteria-box d-flex align-items-center justify-content-center">
+              <div style="font-size: 25px;"><i class="fa-solid fa-graduation-cap fa-2xl"></i></i></div>
+              <div class="text end ps-2">
+                <span class="fw-bold">Qualification</span>
+                <p class="mb-0">Bachelor Deg.</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-3">
+            <div class="criteria-box d-flex align-items-center justify-content-center">
+              <div style="font-size: 25px;"><i class="fa-solid fa-cake-candles fa-2xl"></i></div>
+              <div class="text end ps-2">
+                <span class="fw-bold">Age </span>
+                <p class="mb-0">No limit</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-3">
+            <div class="criteria-box d-flex align-items-center justify-content-center">
+              <div style="font-size: 25px;"><i class="fa-solid fa-repeat fa-2xl"></i></div>
+              <div class="text end ps-2">
+                <span class="fw-bold">No. of Attempt</span>
+                <p class="mb-0">No limit</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+<!-- Syllabus Section -->
+    <section id="syllabus" class="py-4">
+      <div class="container">
+        <h3 class="display-6 fw-bold text-center mb-5">CAT Syllabus</h3>
+        <div id="carouselExampleCaptions" class="carousel slide" data-bs-ride="carousel">
+          <div class="carousel-indicators">
+            <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+            <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1" aria-label="Slide 2"></button>
+            <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2" aria-label="Slide 3"></button>
+          </div>
+          <div class="carousel-inner">
+            <div class="carousel-item active">
+              <div class="bg-image box-bg2 d-flex align-items-center">
+                <div class="container py-5 mt-5 box-bg-index">
+                  <div class="carousel-caption d-none d-md-block">
+                    <h5 class="display-4 fw-bold text-center" style="color: #fff">Verbal Ability & Reading Comprehension (VARC)</h5>
+                    <p class="fw-bold">Reading Comprehension: Passage-based questions to test understanding
+                      and inference skills.</p>
+                    <p class="fw-bold">Verbal Ability: Sentence correction, para jumbles, para summary, and
+                      odd sentence out.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="carousel-item">
+              <div class="bg-image box-bg2 d-flex align-items-center">
+                <div class="container py-5 mt-5 box-bg-index">
+                  <div class="carousel-caption d-none d-md-block">
+                    <h5 class="display-4 fw-bold text-center" style="color: #fff">Data Interpretation & Logical Reasoning (DILR)</h5>
+                    <p class="fw-bold">Data Interpretation: Tables, graphs, charts, and caselets.</p>
+                    <p class="fw-bold">Logical Reasoning: Arrangements, puzzles, seating arrangements, and
+                      Venn diagrams.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="carousel-item">
+              <div class="bg-image box-bg2 d-flex align-items-center">
+                <div class="container py-5 mt-5 box-bg-index">
+                  <div class="carousel-caption d-none d-md-block">
+                    <h5 class="display-4 fw-bold text-center" style="color: #fff">Quantitative Ability (QA)</h5>
+                    <p class="fw-bold">Arithmetic: Percentages, profit & loss, time & work, time &
+                      distance.</p>
+                      <p class="fw-bold">Algebra: Quadratic equations, inequalities, progressions.</p>
+                      <p class="fw-bold">Geometry: Circles, triangles, mensuration.</p>
+                      <p class="fw-bold">Number System: Divisibility, factors, multiples.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Previous</span>
+          </button>
+          <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Next</span>
+          </button>
+       </div> 
+      </div>
+    </section>
+  
+    <!-- Recommended Books Section -->
+    <section id="recommended-books" class="py-4" >
+      <div class="container pt-5">
+        <h3 class="display-6 fw-bold text-center mb-5">Recommended Books</h3>
+        <div class="d-flex justify-content-center">
+          <div class="m-3">
+            <img src="book-1 (1).cat" class="cat-book">
+            <p class="mb-0 mt-2">VARC</p>
+          </div>
+          <div class="m-3">
+            <img src="book-2 (1).cat" class="cat-book">
+            <p class="mb-0 mt-2">DILR</p>
+          </div>
+          <div class="m-3">
+            <img src="book-3 (1).cat" class="cat-book">
+            <p class="mb-0 mt-2">Quantitative Ability</p>
+          </div>
+          <div class="m-3">
+            <img src="book-4 (1).cat" class="cat-book">
+            <p class="mb-0 mt-2">General Preparation:</p>
+          </div>
+        </div>
+        <!-- <ul>
+          <li>
+            <strong>Verbal Ability & Reading Comprehension:</strong> "How to
+            Prepare for Verbal Ability and Reading Comprehension for CAT" by
+            Arun Sharma & Meenakshi Upadhyay
+          </li>
+          <li>
+            <strong>Data Interpretation & Logical Reasoning:</strong> "Logical
+            Reasoning and Data Interpretation for the CAT" by Nishit K. Sinha
+          </li>
+          <li>
+            <strong>Quantitative Ability:</strong> "How to Prepare for
+            Quantitative Aptitude for CAT" by Arun Sharma
+          </li>
+          <li>
+            <strong>General Preparation:</strong> "The Pearson Guide to
+            Quantitative Aptitude for Competitive Examinations" by Dinesh
+            Khattar
+          </li>
+        </ul> -->
+      </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section id="faq" class="py-4">
+      <div class="container">
+        <h3 class="section-title">Frequently Asked Questions</h3>
+        <div class="accordion faq" id="faqAccordion">
+          <div class="accordion-item">
+            <h2 class="accordion-header" id="faqHeadingOne">
+              <button
+                class="accordion-button"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#faqCollapseOne"
+                aria-expanded="true"
+                aria-controls="faqCollapseOne"
+              >
+                What is the CAT exam?
+              </button>
+            </h2>
+            <div
+              id="faqCollapseOne"
+              class="accordion-collapse collapse show"
+              aria-labelledby="faqHeadingOne"
+              data-bs-parent="#faqAccordion"
+            >
+              <div class="accordion-body">
+                The Common Admission Test (CAT) is an entrance exam for
+                admission to postgraduate management programs, primarily at the
+                Indian Institutes of Management (IIMs) and other top business
+                schools in India.
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h2 class="accordion-header" id="faqHeadingTwo">
+              <button
+                class="accordion-button collapsed"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#faqCollapseTwo"
+                aria-expanded="false"
+                aria-controls="faqCollapseTwo"
+              >
+                How is the CAT score calculated?
+              </button>
+            </h2>
+            <div
+              id="faqCollapseTwo"
+              class="accordion-collapse collapse"
+              aria-labelledby="faqHeadingTwo"
+              data-bs-parent="#faqAccordion"
+            >
+              <div class="accordion-body">
+                The CAT score is calculated based on the candidate's performance
+                in each section. The raw scores are converted to scaled scores
+                through a normalization process to account for variations in
+                difficulty across different test slots.
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h2 class="accordion-header" id="faqHeadingThree">
+              <button
+                class="accordion-button collapsed"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#faqCollapseThree"
+                aria-expanded="false"
+                aria-controls="faqCollapseThree"
+              >
+                Can I appear for CAT multiple times?
+              </button>
+            </h2>
+            <div
+              id="faqCollapseThree"
+              class="accordion-collapse collapse"
+              aria-labelledby="faqHeadingThree"
+              data-bs-parent="#faqAccordion"
+            >
+              <div class="accordion-body">
+                Yes, candidates can appear for the CAT exam multiple times.
+                There is no restriction on the number of attempts. The exam is
+                conducted annually, and candidates can choose to appear each
+                year.
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h2 class="accordion-header" id="faqHeadingFour">
+              <button
+                class="accordion-button collapsed"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#faqCollapseFour"
+                aria-expanded="false"
+                aria-controls="faqCollapseFour"
+              >
+                Is there any age limit for the CAT exam?
+              </button>
+            </h2>
+            <div
+              id="faqCollapseFour"
+              class="accordion-collapse collapse"
+              aria-labelledby="faqHeadingFour"
+              data-bs-parent="#faqAccordion"
+            >
+              <div class="accordion-body">
+                No, there is no age limit for appearing in the CAT exam.
+                Candidates of any age can apply, provided they meet the
+                educational qualification criteria. 
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+       <!------------------footer--------------->
+        
+       <footer style="background-color:#dad8d8;">
+        <div class="container">
+           <div class="row">
+            <div class="col-6">
+              <h4 class="px-5 pt-3 mb-0 display-5 fw-bold" style="color: #858585;">Follow Us</h4>
+             <ul class="list-group flex-row px-5 pb-3" style="list-style-type: none;">
+              <li class="list-item pe-2"><i class="fa-brands fa-facebook-f fa-lg"></i> Facebook</li>
+              <li class="list-item px-2"><i class="fa-brands fa-instagram fa-lg"></i> Instagram</li>
+              <li class="list-item px-2"><i class="fa-brands fa-linkedin-in fa-lg"></i> Linkedin</li>
+             </ul>
+              <p class="px-5"> © 2026 CrackExam, All rigths are reserved. </p>
+            </div>
+            <div class="col-6 d-flex align-items-center justify-content-end">
+              <a href="index.html">
+                <img src="logo-no-background.png" style="width: 200px;"></a>
+            </div>
+            </div>
+          </div>
+          <!-- <p class="float-end"><a href="#"><i class="fa-solid fa-angles-up fa-bounce fa-2xl"></i></a></p> -->
+        </div>
+       </footer>
+    <!-- Bootstrap js-->
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>

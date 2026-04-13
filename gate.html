@@ -1,0 +1,581 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- Bootstrap CSS -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC"
+      crossorigin="anonymous"
+    />
+    <!--design css--> 
+    <link
+      rel="stylesheet"
+      href="https://unpkg.com/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://unpkg.com/bs-brain@2.0.4/components/heroes/hero-3/assets/css/hero-3.css"
+    />
+    <!--own css-->
+    <link rel="stylesheet" href="public/css/index.css" />
+    <link rel="stylesheet" href="public/css/exam.css" />
+    <link rel="stylesheet" href="public/css/gate.css" />
+    <!-- font-family -->
+    <!--font 1-->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Athiti:wght@200;300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <!--font 2-->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <!--font 3-->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Red+Hat+Text:ital,wght@0,300..700;1,300..700&display=swap"
+      rel="stylesheet"
+    />
+    <!--for icon--> 
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
+      integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
+    <title>Project</title>
+  </head>
+  <body>
+    <!--Header-->
+    <div class="container">
+      <header
+        class="d-flex flex-wrap align-items-center justify-content-center py-3 mb-4 index-design"
+      >
+        <a
+          href="index.html"
+          class="d-flex align-items-center col-md-3 mb-2 mb-md-0 text-dark text-decoration-none"
+          ><img src="logo-no-background.png" style="width: 200px" />
+        </a>
+
+        <ul class="nav col-12 col-md-auto mb-2 justify-content-center mb-md-0">
+          <li>
+            <a href="index.html" class="nav-link px-2 link-dark active">Home</a>
+          </li>
+          <li>
+            <a href="exam.html" class="nav-link px-2 link-dark">Exam</a>
+          </li>
+          <li><a href="test.html" class="nav-link px-2 link-dark">Test</a></li>
+          <li>
+            <a href="resources.html" class="nav-link px-2 link-dark"
+              >Resources</a
+            >
+          </li>
+          <li>
+            <a href="current.html" class="nav-link px-2 link-dark"
+              >Current Affairs</a
+            >
+          </li>
+          <li>
+            <a href="about.html" class="nav-link px-2 link-dark">About</a>
+          </li>
+        </ul>
+
+        <div class="col-md-3 text-end">
+          <button
+            type="button"
+            class="btn me-2 btn-1"
+            data-bs-toggle="modal"
+            data-bs-target="#login-btn"
+          >
+            Login
+          </button>
+          <button
+            type="button"
+            class="btn btn-2"
+            data-bs-toggle="modal"
+            data-bs-target="#signup-btn"
+          >
+            Sign-up
+          </button>
+        </div>
+      </header>
+    </div>
+    <div class="bg-image box-bg d-flex align-items-center">
+      <div class="container box-bg-index py-5 mt-5">
+        <div class="row">
+          <div class="col-xs-12">
+            <h2 class="display-4 fw-bold text-center" style="color: #fff">
+              Exam Guide:GATE      
+            </h2>
+            <p class="fw-bold text-center" style="color: #fff">
+              Your Comprehensive Resource for GATE Exam Preparation
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+ <!--header---->
+  <section class="header-2 position-sticky top-0 border-bottom border-2" style="background-color: #fff;">
+    <div class="container py-3">
+      <div class="row">
+        <div class="col-12">
+          <ul class="nav justify-content-center">
+            <li class="nav-item">
+              <a class="nav-link link-dark" href="#intro">Introduction</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link link-dark" href="#exam-pattern"
+                >Exam Pattern</a
+              >
+            </li>
+            <li class="nav-item">
+              <a class="nav-link link-dark" href="#eligibility">Eligibility</a>   
+            </li>
+            <li class="nav-item">
+              <a class="nav-link link-dark" href="#syllabus">Syllabus</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link link-dark" href="#recommended-books">Books</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link link-dark" href="#faq">FAQs</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+<!-- Introduction Section -->
+    <section id="introduction" class="py-4">
+      <div class="container my-4">
+        <div class="row">
+          <div class="col-6 d-flex flex-column justify-content-center">
+            <h2 class="section-title">Welcome to the GATE Exam Guide</h2>
+            <p>
+              The Graduate Aptitude Test in Engineering (GATE) is a
+              national-level entrance exam for admission to postgraduate
+              engineering programs in India. It is conducted jointly by the
+              Indian Institute of Science (IISc) and seven Indian Institutes of
+              Technology (IITs) on behalf of the National Coordination Board
+              (NCB)-GATE, Department of Higher Education, Ministry of Education,
+              Government of India. GATE scores are also used by various public
+              sector undertakings (PSUs) for recruitment purposes. This guide
+              provides comprehensive information to help you prepare effectively
+              for the GATE exam. 
+            </p>
+          </div>
+          <div class="col-6">
+            <img
+              src="gate-1.png"
+              style="
+                height: 300px;
+                width: 550px;
+                box-shadow: 2px 1px 9px rgb(0 0 0 /11%);
+                border-radius: 10%;
+              "
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Exam Pattern Section -->
+    <section id="exam-pattern" class="py-4">
+      <div class="container">
+        <h3 class="display-6 fw-bold text-center mb-5">GATE Exam Pattern</h3>
+        <div class="row gy-3">
+          <div class="col-4">
+            <div class="p-4 gate-pattern-box">
+              <h4 class="fw-bold text-start">Mode of Examination:</h4>
+              <p class="text-start">GATE is conducted in online mode as a computer-based test (CBT).</p>
+            </div>
+          </div>
+          <div class="col-4">
+            <div class="p-4 gate-pattern-box">
+              <h4 class="fw-bold text-start">Duration:</h4>
+              <p class="text-start">The exam duration is 3 hours (180 minutes).</p>
+            </div>
+          </div>
+          <div class="col-4">
+            <div class="p-4 gate-pattern-box">
+              <h4 class="fw-bold text-start">Total Marks:</h4>
+              <p class="text-start">The exam is out of 100 marks.</p>
+            </div>
+          </div>
+        </div>
+        <div class="row pt-4">
+          <div class="col-4">
+            <div class="p-4 gate-pattern-box2">
+              <h4 class="fw-bold text-start">Sections:</h4>
+              <p class="text-start">The exam consists of three sections: General Aptitude, Engineering
+                Mathematics, and Subject-specific questions.</p>
+            </div>
+          </div>
+          <div class="col-4">
+            <div class="p-4 gate-pattern-box2">
+              <h4 class="fw-bold text-start">Number of Questions:</h4>
+              <p class="text-start">There are a total of 65 questions, comprising multiple-choice questions (MCQs) and numerical answer type (NAT) questions.</p>
+            </div>
+          </div>
+          <div class="col-4">
+            <div class="p-4 gate-pattern-box2">
+              <h4 class="fw-bold text-start">Marking Scheme:</h4>
+              <p class="text-start">MCQs have negative marking: 1/3 mark deducted for 1-mark questions and 2/3 mark deducted for 2-mark questions. NAT questions do not have negative marking.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    
+    <!-- Eligibility Criteria Section -->
+    <section id="eligibility" class="py-4">
+      <div class="container pt-5">
+        <h3 class="display-6 fw-bold text-center mb-5">Eligibility Criteria</h3>
+        <div class="row g-5">
+          <div class="col-3">
+            <div class="criteria-box d-flex align-items-center justify-content-center">
+              <div style="font-size: 25px;"><i class="fa-duotone fa-solid fa-passport fa-2xl"></i></div>
+              <div class="text end ps-2">
+                <span class="fw-bold">Nationality</span>
+                <p class="mb-0">Open to all</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-3">
+            <div class="criteria-box d-flex align-items-center justify-content-center">
+              <div style="font-size: 25px;"><i class="fa-solid fa-graduation-cap fa-2xl"></i></i></div>
+              <div class="text end ps-2">
+                <span class="fw-bold">Qualification</span>
+                <p class="mb-0">Bechelor Deg.</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-3">
+            <div class="criteria-box d-flex align-items-center justify-content-center">
+              <div style="font-size: 25px;"><i class="fa-solid fa-cake-candles fa-2xl"></i></div>
+              <div class="text end ps-2">
+                <span class="fw-bold">Age</span>
+                <p class="mb-0">No age limit</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-3">
+            <div class="criteria-box d-flex align-items-center justify-content-center">
+              <div style="font-size: 25px;"><i class="fa-solid fa-repeat fa-2xl"></i></div>
+              <div class="text end ps-2">
+                <span class="fw-bold">No. of Attempt</span>
+                <p class="mb-0">No limit</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Syllabus Section -->
+    <section id="syllabus" class="py-4">
+      <div class="container pt-5">
+        <h3 class="display-6 fw-bold text-center mb-5">GATE Syllabus</h3>
+        <div id="carouselExampleCaptions" class="carousel slide" data-bs-ride="carousel">
+          <div class="carousel-indicators">
+            <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+            <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1" aria-label="Slide 2"></button>
+            <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2" aria-label="Slide 3"></button>
+          </div>
+          <div class="carousel-inner">
+            <div class="carousel-item active">
+              <div class="bg-image box-bg2 d-flex align-items-center">
+                <div class="container py-5 mt-5 box-bg-index">
+                  <div class="carousel-caption d-none d-md-block">
+                <h5 class="display-4 fw-bold text-center" style="color: #fff">General Aptitude</h5>
+                <p class="fw-bold">Verbal Ability: English grammar, sentence completion, verbal
+                  analogies, word groups, instructions, critical reasoning, and verbal
+                  deduction.</p>
+                  <p class="fw-bold">Numerical Ability: Numerical computation, numerical estimation,
+                    numerical reasoning, and data interpretation.</p>
+               </div>
+             </div>
+            </div>
+            </div>
+            <div class="carousel-item">
+              <div class="bg-image box-bg2 d-flex align-items-center">
+                <div class="container py-5 mt-5 box-bg-index">
+                  <div class="carousel-caption d-none d-md-block">
+                    <h5 class="display-4 fw-bold text-center" style="color: #fff">Engineering Mathematics</h5>
+                    <p class="fw-bold">Linear Algebra: Matrix algebra, systems of linear equations,
+                      eigenvalues, and eigenvectors.</p>
+                    <p class="fw-bold">Calculus: Differential and integral calculus, limit, continuity, and
+                      differentiability.</p>
+                    <p class="fw-bold">Differential Equations: First-order equations (linear and
+                      nonlinear), higher-order linear differential equations, Cauchy’s and
+                      Euler’s equations, initial and boundary value problems.</p>
+                    <p class="fw-bold">Probability and Statistics: Mean, median, mode, standard deviation,
+                      random variables, Poisson and normal distributions.</p>
+                    <p class="fw-bold">Numerical Methods: Solutions of nonlinear algebraic equations,
+                      single and multi-step methods for differential equations.</p>  
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="carousel-item">
+              <div class="bg-image box-bg2 d-flex align-items-center">
+                <div class="container py-5 mt-5 box-bg-index">
+                  <div class="carousel-caption d-none d-md-block">
+                    <h5 class="display-4 fw-bold text-center" style="color: #fff">Subject-Specific Syllabus</h5>
+                    <p class="fw-bold">The subject-specific syllabus includes core topics relevant to the
+                      chosen engineering discipline. Candidates should refer to the official
+                      GATE website for detailed subject-specific syllabi.</p>
+                    </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Previous</span>
+          </button>
+          <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Next</span>
+          </button>
+        </div>
+    </div>
+    </section> 
+    <!-- <section id="syllabus" class="py-4">
+      <div class="container">
+        <h3 class="section-title">GATE Syllabus</h3>
+        <p>
+          The GATE exam syllabus varies depending on the subject selected by the
+          candidate. Here is a brief overview of the common subjects:
+        </p>
+
+        <h4>General Aptitude</h4>
+        <ul>
+          <li>
+            Verbal Ability: English grammar, sentence completion, verbal
+            analogies, word groups, instructions, critical reasoning, and verbal
+            deduction.
+          </li>
+          <li>
+            Numerical Ability: Numerical computation, numerical estimation,
+            numerical reasoning, and data interpretation.
+          </li>
+        </ul>
+
+        <h4>Engineering Mathematics</h4>
+        <ul>
+          <li>
+            Linear Algebra: Matrix algebra, systems of linear equations,
+            eigenvalues, and eigenvectors.
+          </li>
+          <li>
+            Calculus: Differential and integral calculus, limit, continuity, and
+            differentiability.
+          </li>
+          <li>
+            Differential Equations: First-order equations (linear and
+            nonlinear), higher-order linear differential equations, Cauchy’s and
+            Euler’s equations, initial and boundary value problems.
+          </li>
+          <li>
+            Probability and Statistics: Mean, median, mode, standard deviation,
+            random variables, Poisson and normal distributions.
+          </li>
+          <li>
+            Numerical Methods: Solutions of nonlinear algebraic equations,
+            single and multi-step methods for differential equations.
+          </li>
+        </ul>
+
+        <h4>Subject-Specific Syllabus</h4>
+        <p>
+          The subject-specific syllabus includes core topics relevant to the
+          chosen engineering discipline. Candidates should refer to the official
+          GATE website for detailed subject-specific syllabi.
+        </p>
+      </div>
+    </section> -->
+
+    <!-- Recommended Books Section -->
+    <section id="recommended-books" class="py-4" >
+      <div class="container pt-5">
+        <h3 class="display-6 fw-bold text-center mb-5">Recommended Books</h3>
+        <div class="d-flex justify-content-center">
+          <div class="m-3">
+            <img src="book-1 (1).gate.png" class="gate-book">
+          </div>
+          <div class="m-3">
+            <img src="book-2 (1).gate.png" class="gate-book">
+          </div>
+          <div class="m-3">
+            <img src="book-3 (1).gate.png" class="gate-book">
+          </div>
+          <div class="m-3">
+            <img src="book-4 (1).gate.png" class="gate-book">
+          </div>
+          <div class="m-3">
+            <img src="book-5 (1).gate.png" class="gate-book">
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- FAQ Section -->
+    <section id="faq" class="py-4">
+      <div class="container">
+        <h3 class="section-title">Frequently Asked Questions</h3>
+        <div class="accordion faq" id="faqAccordion">
+          <div class="accordion-item">
+            <h2 class="accordion-header" id="faqHeadingOne">
+              <button
+                class="accordion-button"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#faqCollapseOne"
+                aria-expanded="true"
+                aria-controls="faqCollapseOne"
+              >
+                What is the GATE exam?
+              </button>
+            </h2>
+            <div
+              id="faqCollapseOne"
+              class="accordion-collapse collapse show"
+              aria-labelledby="faqHeadingOne"
+              data-bs-parent="#faqAccordion"
+            >
+              <div class="accordion-body">
+                The Graduate Aptitude Test in Engineering (GATE) is an entrance
+                exam for postgraduate engineering programs and is also used by
+                public sector undertakings (PSUs) for recruitment.
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h2 class="accordion-header" id="faqHeadingTwo">
+              <button
+                class="accordion-button collapsed"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#faqCollapseTwo"
+                aria-expanded="false"
+                aria-controls="faqCollapseTwo"
+              >
+                How is the GATE score calculated?
+              </button>
+            </h2>
+            <div
+              id="faqCollapseTwo"
+              class="accordion-collapse collapse"
+              aria-labelledby="faqHeadingTwo"
+              data-bs-parent="#faqAccordion"
+            >
+              <div class="accordion-body">
+                The GATE score is calculated based on the candidate's
+                performance in the exam, using a normalization process for
+                multi-session papers. The score is valid for three years from
+                the date of announcement of results.
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h2 class="accordion-header" id="faqHeadingThree">
+              <button
+                class="accordion-button collapsed"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#faqCollapseThree"
+                aria-expanded="false"
+                aria-controls="faqCollapseThree"
+              >
+                Can I appear for GATE in multiple subjects?
+              </button>
+            </h2>
+            <div
+              id="faqCollapseThree"
+              class="accordion-collapse collapse"
+              aria-labelledby="faqHeadingThree"
+              data-bs-parent="#faqAccordion"
+            >
+              <div class="accordion-body">
+                Yes, candidates can appear for up to two different subjects,
+                provided they fall within the permitted combination of subjects
+                as listed by the GATE organizing committee.
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h2 class="accordion-header" id="faqHeadingFour">
+              <button
+                class="accordion-button collapsed"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#faqCollapseFour"
+                aria-expanded="false"
+                aria-controls="faqCollapseFour"
+              >
+                Is there any negative marking in the GATE exam?
+              </button>
+            </h2>
+            <div
+              id="faqCollapseFour"
+              class="accordion-collapse collapse"
+              aria-labelledby="faqHeadingFour"
+              data-bs-parent="#faqAccordion"
+            >
+              <div class="accordion-body">
+                Yes, there is negative marking for multiple-choice questions
+                (MCQs). 1/3 mark is deducted for incorrect answers to 1-mark
+                questions, and 2/3 mark is deducted for incorrect answers to
+                2-mark questions. There is no negative marking for numerical
+                answer type (NAT) questions.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+ <!------------------footer--------------->
+        
+ <footer style="background-color:#dad8d8;">
+  <div class="container">
+     <div class="row">
+      <div class="col-6">
+        <h4 class="px-5 pt-3 mb-0 display-5 fw-bold" style="color: #858585;">Follow Us</h4>
+       <ul class="list-group flex-row px-5 pb-3" style="list-style-type: none;">
+        <li class="list-item pe-2"><i class="fa-brands fa-facebook-f fa-lg"></i> Facebook</li>
+        <li class="list-item px-2"><i class="fa-brands fa-instagram fa-lg"></i> Instagram</li>
+        <li class="list-item px-2"><i class="fa-brands fa-linkedin-in fa-lg"></i> Linkedin</li>
+       </ul>
+        <p class="px-5"> © 2026 CrackExam, All rigths are reserved. </p>
+      </div>
+      <div class="col-6 d-flex align-items-center justify-content-end">
+        <a href="index.html">
+          <img src="logo-no-background.png" style="width: 200px;"></a>
+      </div>
+      </div>
+    </div>
+    <!-- <p class="float-end"><a href="#"><i class="fa-solid fa-angles-up fa-bounce fa-2xl"></i></a></p> -->
+  </div>
+ </footer>
+<!-- Bootstrap js-->
+<script
+src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+crossorigin="anonymous"
+></script>
+  </body>
+</html>

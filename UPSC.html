@@ -1,0 +1,489 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- Bootstrap CSS -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC"
+      crossorigin="anonymous"
+    />
+    <!--design css-->
+    <link
+      rel="stylesheet"
+      href="https://unpkg.com/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://unpkg.com/bs-brain@2.0.4/components/heroes/hero-3/assets/css/hero-3.css"
+    />
+    <!--own css-->
+    <link rel="stylesheet" href="public/css/index.css" />
+    <link rel="stylesheet" href="public/css/exam.css" />
+    <link rel="stylesheet" href="public/css/upsc.css" />
+    <!-- font-family -->
+    <!--font 1-->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Athiti:wght@200;300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <!--font 2-->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <!--font 3-->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Red+Hat+Text:ital,wght@0,300..700;1,300..700&display=swap"
+      rel="stylesheet"
+    />
+    <!--for icon-->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
+      integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
+    <title>Project</title>
+  </head>
+  <body>
+    <!--Header-->
+    <div class="container">
+      <header
+        class="d-flex flex-wrap align-items-center justify-content-center py-3 mb-4 index-design"
+      >
+        <a
+          href="index.html"
+          class="d-flex align-items-center col-md-3 mb-2 mb-md-0 text-dark text-decoration-none"
+        >
+          <img src="logo-no-background.png" style="width: 200px" />
+        </a>
+
+        <ul class="nav col-12 col-md-auto mb-2 justify-content-center mb-md-0">
+          <li>
+            <a href="index.html" class="nav-link px-2 link-dark active">Home</a>
+          </li>
+          <li>
+            <a href="exam.html" class="nav-link px-2 link-dark">Exam</a>
+          </li>
+          <li>
+            <a href="resources.html" class="nav-link px-2 link-dark"
+              >Resources</a
+            >
+          </li>
+          <li>
+            <a href="current.html" class="nav-link px-2 link-dark"
+              >Current Affairs</a
+            >
+          </li>
+          <li>
+            <a href="about.html" class="nav-link px-2 link-dark">About</a>
+          </li>
+        </ul>
+
+        <div class="col-md-3 text-end">
+          <button
+            type="button"
+            class="btn me-2 btn-1"
+            data-bs-toggle="modal"
+            data-bs-target="#login-btn"
+          >
+            Login
+          </button>
+          <button
+            type="button"
+            class="btn btn-2"
+            data-bs-toggle="modal"
+            data-bs-target="#signup-btn"
+          >
+            Sign-up
+          </button>
+        </div>
+      </header>
+    </div>
+    <div class="bg-image box-bg d-flex align-items-center">
+      <div class="container py-5 mt-5 box-bg-index">
+        <div class="row">
+          <div class="col-xs-12">
+            <h2 class="display-4 fw-bold text-center" style="color: #fff">
+              Exam Guide:UPSC
+            </h2>
+            <p class="fw-bold text-center" style="color: #fff">
+              Your Comprehensive Resource for UPSC Civil Services Exam
+              Preparation
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!--header 2-->
+    <section class="header-2 position-sticky top-0 border-bottom border-2" style="background-color: #fff;">
+    <div class="container py-3">
+      <div class="row board ">
+        <div class="col-12">
+          <ul class="nav justify-content-center">
+            <li class="nav-item">
+              <a class="nav-link link-dark" href="#intro">Introduction</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link link-dark" href="#exam-pattern"
+                >Exam Pattern</a
+              >
+            </li>
+            <li class="nav-item">
+              <a class="nav-link link-dark" href="#eligibility">Eligibility</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link link-dark" href="#syllabus">Syllabus</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link link-dark" href="#recommended-books">Books</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link link-dark" href="#faq">FAQs</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+    <!--introduction-->
+    <section id="intro" class="py-4">
+      <div class="container pt-5">
+        <div class="row py-4">
+          <div class="col-6 d-flex flex-column justify-content-center pe-2">
+            <h2>Welcome to the UPSC Exam Guide</h2>
+            <p>
+              The Union Public Service Commission (UPSC) Civil Services Exam is
+              one of India's most prestigious and competitive examinations. It
+              opens the door to a career in the Indian Administrative Service
+              (IAS), Indian Police Service (IPS), Indian Foreign Service (IFS),
+              and other distinguished positions. This guide aims to provide you
+              with all the information you need to succeed in this challenging
+              exam.
+            </p>
+          </div>
+          <div class="col-6 my-4">
+            <img
+              src="upsc-1.png"
+              style="
+                height: 300px;
+                width: 550px;
+                box-shadow: 2px 1px 9px rgb(0 0 0 / 20%);
+                border-radius: 10px;
+              "
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+    <!--Exam pattern-->
+    <section id="exam-pattern" class="py-4">
+      <div class="container pt-5 ">
+        <h3 class="display-6 fw-bold text-center mb-5">UPSC Exam Pattern</h3>
+        <div class="row">
+          <div class="col-4">
+            <div class="p-4 exam-pattern-box" >
+              <h4 class="fw-bold text-start">Preliminary Exam:</h4>
+              <p class="text-start">The Preliminary Exam consists of two objective-type papers:
+                General Studies Paper I and CSAT Paper II. It is a screening test
+                to shortlist candidates for the Mains exam.</p>
+            </div>
+          </div>
+          <div class="col-4">
+            <div class="p-4 exam-pattern-box">
+              <h4 class="fw-bold text-start">Main Exam:</h4>
+              <p class="text-start">The Main Exam is a written examination consisting of nine papers,
+                including four General Studies papers, two optional papers, and an
+                essay paper. It tests candidates' in-depth knowledge of subjects.</p>
+            </div>
+          </div>
+          <div class="col-4">
+            <div class="p-4 exam-pattern-box">
+              <h4 class="fw-bold text-start">Interview:</h4>
+              <p class="text-start">The Interview, or Personality Test, is the final stage of the UPSC
+                exam. It assesses candidates' personalities, communication skills,
+                and suitability for a career in civil services.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!---------eligibility----------->
+    <section id="eligibility" class="py-4">
+      <div class="container pt-5">
+        <h3 class="display-6 fw-bold text-center mb-5">Eligibility Criteria</h3>
+        <div class="row g-5">
+          <div class="col-3">
+            <div class="criteria-box d-flex align-items-center justify-content-center">
+              <div style="font-size: 25px;"><i class="fa-duotone fa-solid fa-passport fa-2xl"></i></div>
+              <div class="text end ps-2">
+                <span class="fw-bold">Nationality</span>
+                <p class="mb-0">Indian</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-3">
+            <div class="criteria-box d-flex align-items-center justify-content-center">
+              <div style="font-size: 25px;"><i class="fa-solid fa-graduation-cap fa-2xl"></i></i></div>
+              <div class="text end ps-2">
+                <span class="fw-bold">Qualification</span>
+                <p class="mb-0">Graduation</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-3">
+            <div class="criteria-box d-flex align-items-center justify-content-center">
+              <div style="font-size: 25px;"><i class="fa-solid fa-cake-candles fa-2xl"></i></div>
+              <div class="text end ps-2">
+                <span class="fw-bold">Age</span>
+                <p class="mb-0">between 21 to 32 </p>
+              </div>
+            </div>
+          </div>
+          <div class="col-3">
+            <div class="criteria-box d-flex align-items-center justify-content-center">
+              <div style="font-size: 25px;"><i class="fa-solid fa-repeat fa-2xl"></i></div>
+              <div class="text end ps-2">
+                <span class="fw-bold">No. of Attempt</span>
+                <p class="mb-0">6</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- <ul>
+          <li>
+            <strong>Nationality:</strong> Must be a citizen of India for IAS and
+            IPS.
+          </li>
+          <li>
+            <strong>Educational Qualification:</strong> Must hold a graduation
+            degree from a recognized university.
+          </li>
+          <li>
+            <strong>Age Limit:</strong> Generally, candidates must be between 21
+            and 32 years of age, with relaxation for reserved categories.
+          </li>
+          <li>
+            <strong>Number of Attempts:</strong> General category candidates
+            have 6 attempts, OBC candidates have 9 attempts, and SC/ST
+            candidates have unlimited attempts until they reach the age limit.
+          </li>
+        </ul> -->
+      </div>
+    </section>
+    <!--========Syllabus========-->
+    <section id="syllabus" class="py-4">
+      <div class="container pt-5">
+        <h3 class="display-6 fw-bold text-center mb-5">UPSC Syllabus</h3>
+        <div id="carouselExampleCaptions" class="carousel slide" data-bs-ride="carousel">
+          <div class="carousel-indicators">
+            <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+            <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1" aria-label="Slide 2"></button>
+          </div>
+          <div class="carousel-inner">
+            <div class="carousel-item active">
+              <div class="bg-image box-bg2 d-flex align-items-center">
+                <div class="container py-5 mt-5 box-bg-index">
+                  <div class="carousel-caption d-none d-md-block">
+                <h5 class="display-4 fw-bold text-center" style="color: #fff">Preliminary Exam</h5>
+                <p class="fw-bold">General Studies Paper I: History, Geography, Polity, Economy,
+                  Environment, Science, and Current Affairs.</p>
+                  <p class="fw-bold">CSAT Paper II: Comprehension, Logical Reasoning, Analytical Ability,
+                    Decision Making, and Mathematics.</p>
+               </div>
+             </div>
+            </div>
+            </div>
+            <div class="carousel-item">
+              <div class="bg-image box-bg2 d-flex align-items-center">
+                <div class="container py-5 mt-5 box-bg-index">
+                  <div class="carousel-caption d-none d-md-block">
+                    <h5 class="display-4 fw-bold text-center" style="color: #fff">Main Exam</h5>
+                    <p class="fw-bold">General Studies Papers I-IV: Indian Heritage, Governance,
+                      Technology, Ethics, and more.</p>
+                    <p class="fw-bold">Optional Papers: Choose two papers from the list of optional
+                      subjects.</p>
+                    <p class="fw-bold">Essay Paper: Write essays on multiple topics to showcase analytical
+                      and critical thinking skills.</p>  
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Previous</span>
+          </button>
+          <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Next</span>
+          </button>
+        </div>
+      </div>
+    </div>
+    </section>
+
+    <!--Books-->
+    <section
+      id="recommended-books" class="py-4" >
+      <div class="container pt-5">
+        <h3 class="display-6 fw-bold text-center mb-5">Recommended Books</h3>
+        <div class="d-flex justify-content-center">
+        <div class="m-3">
+          <img src="book-1 (1).upsc.png" class="upsc-book">
+          <p class="mb-0 mt-2">Indian Polity</p>
+          <span>by M. Laxmikanth</span>
+        </div>
+        <div class="m-3">
+          <img src="book-2 (1).upsc.png" class="upsc-book">
+          <p class="mb-0 mt-2">Indian Econom</p>
+          <span>by Ramesh Singh</span>
+        </div>
+        <div class="m-3">
+          <img src="book-3 (1).upsc.png" class="upsc-book">
+          <p class="mb-0 mt-2">General Studies Paper I</p>
+          <span>by McGraw Hill Education</span>
+        </div>
+        <div class="m-3">
+          <img src="book-4 (1).upsc.png" class="upsc-book">
+          <p class="mb-0 mt-2">History of Modern India</p>
+          <span>by Bipan Chandra</span>
+        </div>
+        <div class="m-3">
+          <img src="book-5 (1).upsc.png     " class="upsc-book">
+          <p class="mb-0 mt-2">Geography of India</p>
+          <span>by Majid Husai</span>
+        </div>
+      </div>
+    </div>
+   </section>
+
+    <!--FAQs-->
+    <section id="faq" class="py-4">
+      <div class="container pt-5">
+        <h3>Frequently Asked Questions</h3>
+        <div class="accordion" id="faqAccordion">
+          <div class="accordion-item">
+            <h2 class="accordion-header" id="headingOne">
+              <button
+                class="accordion-button"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#collapseOne"
+                aria-expanded="true"
+                aria-controls="collapseOne"
+              >
+                What is the age limit for the UPSC exam?
+              </button>
+            </h2>
+            <div
+              id="collapseOne"
+              class="accordion-collapse collapse show"
+              aria-labelledby="headingOne"
+              data-bs-parent="#faqAccordion"
+            >
+              <div class="accordion-body">
+                The age limit for general category candidates is 21 to 32 years,
+                with age relaxations for reserved categories.
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h2 class="accordion-header" id="headingTwo">
+              <button
+                class="accordion-button collapsed"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#collapseTwo"
+                aria-expanded="false"
+                aria-controls="collapseTwo"
+              >
+                How many attempts are allowed for the UPSC exam?
+              </button>
+            </h2>
+            <div
+              id="collapseTwo"
+              class="accordion-collapse collapse"
+              aria-labelledby="headingTwo"
+              data-bs-parent="#faqAccordion"
+            >
+              <div class="accordion-body">
+                General category candidates have 6 attempts, OBC candidates have
+                9 attempts, and SC/ST candidates have unlimited attempts until
+                they reach the age limit.
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h2 class="accordion-header" id="headingThree">
+              <button
+                class="accordion-button collapsed"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#collapseThree"
+                aria-expanded="false"
+                aria-controls="collapseThree"
+              >
+                What are the best books for UPSC preparation?
+              </button>
+            </h2>
+            <div
+              id="collapseThree"
+              class="accordion-collapse collapse"
+              aria-labelledby="headingThree"
+              data-bs-parent="#faqAccordion"
+            >
+              <div class="accordion-body">
+                Some recommended books include "Indian Polity" by M. Laxmikanth,
+                "Indian Economy" by Ramesh Singh, and "History of Modern India"
+                by Bipan Chandra.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+       <!------------------footer--------------->
+        
+       <footer style="background-color:#dad8d8;">
+        <div class="container">
+           <div class="row">
+            <div class="col-6">
+              <h4 class="px-5 pt-3 mb-0 display-5 fw-bold" style="color: #858585;">Follow Us</h4>
+             <ul class="list-group flex-row px-5 pb-3" style="list-style-type: none;">
+              <li class="list-item pe-2"><i class="fa-brands fa-facebook-f fa-lg"></i> Facebook</li>
+              <li class="list-item px-2"><i class="fa-brands fa-instagram fa-lg"></i> Instagram</li>
+              <li class="list-item px-2"><i class="fa-brands fa-linkedin-in fa-lg"></i> Linkedin</li>
+             </ul>
+              <p class="px-5"> © 2026 CrackExam, All rigths are reserved. </p>
+            </div>
+            <div class="col-6 d-flex align-items-center justify-content-end">
+              <a href="index.html">
+                <img src="logo-no-background.png" style="width: 200px;"></a>
+            </div>
+            </div>
+          </div>
+          <!-- <p class="float-end"><a href="#"><i class="fa-solid fa-angles-up fa-bounce fa-2xl"></i></a></p> -->
+        </div>
+       </footer>
+    <!-- Bootstrap js-->
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>

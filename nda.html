@@ -1,0 +1,567 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- Bootstrap CSS -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC"
+      crossorigin="anonymous"
+    />
+    <!--design css-->
+    <link
+      rel="stylesheet"
+      href="https://unpkg.com/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://unpkg.com/bs-brain@2.0.4/components/heroes/hero-3/assets/css/hero-3.css"
+    />
+    <!--own css-->
+    <link rel="stylesheet" href="public/css/index.css" />
+    <link rel="stylesheet" href="public/css/exam.css" />
+    <link rel="stylesheet" href="public/css/nda.css" />
+    <link rel="stylesheet" href="public/css/test.css" />
+    <!-- font-family -->
+    <!--font 1-->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Athiti:wght@200;300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <!--font 2-->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <!--font 3-->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Red+Hat+Text:ital,wght@0,300..700;1,300..700&display=swap"
+      rel="stylesheet"
+    />
+    <!--for icon-->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
+      integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
+    <title>Project</title>
+  </head>
+  <body>
+    <!--Header-->
+    <div class="container">
+      <header
+        class="d-flex flex-wrap align-items-center justify-content-center py-3 mb-4 index-design"
+      >
+        <a
+          href="index.html"
+          class="d-flex align-items-center col-md-3 mb-2 mb-md-0 text-dark text-decoration-none"
+        >
+          <img src="logo-no-background.png" style="width: 200px" />
+        </a>
+
+        <ul class="nav col-12 col-md-auto mb-2 justify-content-center mb-md-0">
+          <li>
+            <a href="index.html" class="nav-link px-2 link-dark active">Home</a>
+          </li>
+          <li>
+            <a href="exam.html" class="nav-link px-2 link-dark">Exam</a>
+          </li>
+          <li><a href="test.html" class="nav-link px-2 link-dark">Test</a></li>
+          <li>
+            <a href="resources.html" class="nav-link px-2 link-dark"
+              >Resources</a
+            >
+          </li>
+          <li>
+            <a href="current.html" class="nav-link px-2 link-dark"
+              >Current Affairs</a
+            >
+          </li>
+          <li>
+            <a href="about.html" class="nav-link px-2 link-dark">About</a>
+          </li>
+        </ul>
+
+        <div class="col-md-3 text-end">
+          <button
+            type="button"
+            class="btn me-2 btn-1" 
+            data-bs-toggle="modal"
+            data-bs-target="#login-btn"
+          >
+            Login
+          </button>
+          <button
+            type="button"
+            class="btn btn-2"
+            data-bs-toggle="modal"
+            data-bs-target="#signup-btn"
+          >
+            Sign-up
+          </button>
+        </div>
+      </header>
+    </div>
+    <div class="bg-image box-bg d-flex align-items-center">
+      <div class="container box-bg-index py-5 mt-5">
+        <div class="row">
+          <div class="col-xs-12">
+            <h2 class="display-4 text-center fw-bold" style="color: #fff">
+              Exam Guide:NDA
+            </h2>
+            <p class="text-center fw-bold" style="color: #fff">
+              Your Comprehensive Resource for NDA Exam Preparation
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!--header 2-->
+    <section class="header-2 position-sticky top-0 border-bottom border-2" style="background-color: #fff;">
+    <div class="container py-3">
+      <div class="row">
+        <div class="col-12">
+          <ul class="nav justify-content-center">
+            <li class="nav-item">
+              <a class="nav-link link-dark" href="#intro">Introduction</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link link-dark" href="#exam-pattern"
+                >Exam Pattern</a
+              >
+            </li>
+            <li class="nav-item">
+              <a class="nav-link link-dark" href="#eligibility">Eligibility</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link link-dark" href="#syllabus">Syllabus</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link link-dark" href="#recommended-books">Books</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link link-dark" href="#faq">FAQs</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+    <!-- Introduction Section -->
+    <section id="introduction" class="py-4">
+      <div class="container">
+        <div class="row my-4">
+          <div class="col-6 d-flex flex-column justify-content-center">
+            <h2 class="section-title">Welcome to the NDA Exam Guide</h2>
+            <p>
+              The National Defence Academy (NDA) exam is a prestigious
+              national-level entrance test conducted by the Union Public Service
+              Commission (UPSC) for admission to the National Defence Academy
+              and Naval Academy. It is aimed at selecting candidates for the
+              Indian Army, Navy, and Air Force. This guide provides crucial
+              information to help you prepare effectively for the NDA exam.
+            </p>
+          </div>
+          <div class="col-6">
+            <img
+              src="nda-1.png"
+              style="
+                height: 300px;
+                width: 550px;
+                box-shadow: 2px 1px 9px rgb(0 0 0/11%);
+                border-radius: 10%;
+              "
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Exam Pattern Section -->
+    <section id="exam-pattern" class="py-4">
+      <div class="container">
+        <h3 class="display-6 fw-bold text-center mb-5">NDA Exam Pattern</h3>
+         <div class="row gy-3">
+          <div class="col-4">
+            <div class="p-4 nda-pattern-box">
+              <h4 class="fw-bold text-start">Mode of Examination:</h4>
+              <p class="text-start">The NDA exam is conducted in offline mode (pen-and-paper based).</p>
+            </div>
+          </div>
+          <div class="col-4">
+            <div class="p-4 nda-pattern-box">
+              <h4 class="fw-bold text-start">Number of Questions:</h4>
+              <p class="text-start">Mathematics: 120 questions; General Ability Test: 150 questions.</p>
+            </div>
+          </div>
+          <div class="col-4">
+            <div class="p-4 nda-pattern-box">
+              <h4 class="fw-bold text-start">Total Marks::</h4>
+              <p class="text-start">Mathematics: 300 marks; General Ability Test: 600 marks. Total:
+                900 marks.
+              </p>
+            </div>
+          </div>
+         </div>
+         <div class="row pt-4 d-flex justify-content-center">
+          <div class="col-4">
+            <div class="p-4 nda-pattern-box2">
+              <h4 class="fw-bold text-start">Duration:</h4>
+              <p class="text-start">The exam is conducted in two sessions: Mathematics (2.5 hours) and
+                General Ability Test (2.5 hours).</p>
+            </div>
+          </div>
+          <div class="col-4">
+            <div class="p-4 nda-pattern-box2">
+              <h4 class="fw-bold text-start">Marking Scheme:</h4>
+              <p class="text-start">
+                 For each correct answer, candidates are awarded 2.5 marks. For
+                 each incorrect answer, 0.83 marks are deducted as negative
+                 marking.
+              </p>
+            </div>
+          </div>
+         </div>
+      </div>
+    </section>
+   
+    <!-- Eligibility Criteria Section -->
+
+    <section id="eligibility" class="py-4">
+      <div class="container pt-5">
+        <h3 class="display-6 fw-bold text-center mb-5">Eligibility Criteria</h3>
+        <div class="row g-5">
+          <div class="col-3">
+            <div class="criteria-box d-flex align-items-center justify-content-center">
+              <div style="font-size: 25px;"><i class="fa-duotone fa-solid fa-passport fa-2xl"></i></div>
+              <div class="text end ps-2">
+                <span class="fw-bold">Nationality</span>
+                <p class="mb-0">Indian</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-3">
+            <div class="criteria-box d-flex align-items-center justify-content-center">
+              <div style="font-size: 25px;"><i class="fa-solid fa-graduation-cap fa-2xl"></i></i></div>
+              <div class="text end ps-2">
+                <span class="fw-bold">Qualification</span>
+                <p class="mb-0">12 pass</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-3">
+            <div class="criteria-box d-flex align-items-center justify-content-center">
+              <div style="font-size: 25px;"><i class="fa-solid fa-cake-candles fa-2xl"></i></div>
+              <div class="text end ps-2">
+                <span class="fw-bold">Age</span>
+                <p class="mb-0">between 16 to 19 </p>
+              </div>
+            </div>
+          </div>
+          <div class="col-3">
+            <div class="criteria-box d-flex align-items-center justify-content-center">
+              <div style="font-size: 25px;"><i class="fa-solid fa-children fa-2xl"></i></div>
+              <div class="text end ps-2">
+                <span class="fw-bold">Marital Status</span>
+                <p class="mb-0">Unmarried</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+      </div>
+    </section>
+    <!-- <section id="eligibility" class="py-4" style="background-color: #d0ccf3">
+      <div class="container">
+        <h3 class="section-title">Eligibility Criteria</h3>  
+        <ul>
+          <li>
+            <strong>Nationality:</strong> Indian nationals, as well as subjects
+            of Bhutan and Nepal. Tibetan refugees who came to India before
+            January 1, 1962, with the intention of permanently settling in India
+            are also eligible.
+          </li>
+          <li>
+            <strong>Age Limit:</strong> Candidates must be between 16.5 to 19.5
+            years of age as of the first day of the month in which the course is
+            due to commence.
+          </li>
+          <li>
+            <strong>Educational Qualification:</strong>
+            <ul>
+              <li>
+                <strong>Army Wing:</strong> Candidates must have passed 10+2 or
+                equivalent examination.
+              </li>
+              <li>
+                <strong>Navy and Air Force Wings:</strong> Candidates must have
+                passed 10+2 with Physics and Mathematics. 
+            </ul>
+          </li>
+          <li><strong>Marital Status:</strong> Unmarried candidates only.</li>
+        </ul>
+      </div>
+    </section> -->
+
+    <!-- Syllabus Section -->
+    <section id="syllabus" class="py-4">
+      <div class="container pt-5">
+        <h3 class="display-6 fw-bold text-center mb-5">NDA Syllabus</h3>
+        <div id="carouselExampleCaptions" class="carousel slide" data-bs-ride="carousel">
+          <div class="carousel-indicators">
+            <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+            <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1" aria-label="Slide 2"></button>
+          </div>
+          <div class="carousel-inner">
+            <div class="carousel-item active">
+              <div class="bg-image box-bg2 d-flex align-items-center">
+                <div class="container py-5 mt-5 box-bg-index">
+                  <div class="carousel-caption d-none d-md-block">
+                <h5 class="display-4 fw-bold text-center" style="color: #fff">Mathematic</h5>
+                <p class="fw-bold">Algebra: Complex numbers, quadratic equations, progressions.</p>
+                  <p class="fw-bold">Trigonometry: Trigonometric identities, equations, height and distance.</p>
+                  <P class="fw-bold">Geometry: Coordinate geometry, circles, triangles, quadrilaterals.</P> 
+                  <P class="fw-bold">Calculus: Differentiation, integration.</P> 
+                  <P class="fw-bold">Statistics and Probability: Mean, median, mode, probability theories.</P>
+               </div>
+             </div>
+            </div>
+            </div>
+            <div class="carousel-item">
+              <div class="bg-image box-bg2 d-flex align-items-center">
+                <div class="container py-5 mt-5 box-bg-index">
+                  <div class="carousel-caption d-none d-md-block">
+                    <h5 class="display-4 fw-bold text-center" style="color: #fff">General Ability Test</h5>
+                    <p class="fw-bold">English: Comprehension, grammar, vocabulary, and usage.</p>
+                    <p class="fw-bold">General Knowledge: Current events, history, geography, general science.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Previous</span>
+          </button>
+          <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Next</span> 
+          </button>
+        </div>
+      </div>
+    </div>
+    </section>
+
+    <!-- <section id="syllabus" class="py-4">
+      <div class="container">
+        <h3 class="section-title">NDA Syllabus</h3>
+        <p>The NDA exam syllabus includes the following subjects:</p> 
+        <ul>
+          <li>Algebra: Complex numbers, quadratic equations, progressions.</li>
+          <li>
+            Trigonometry: Trigonometric identities, equations, height and
+            distance.
+          </li>
+          <li>
+            Geometry: Coordinate geometry, circles, triangles, quadrilaterals.
+          </li>
+          <li>Calculus: Differentiation, integration.</li>
+          <li>
+            Statistics and Probability: Mean, median, mode, probability
+            theories.
+          </li>
+        </ul>
+
+        <h4>General Ability Test</h4>
+        <ul>
+          <li>English: Comprehension, grammar, vocabulary, and usage.</li>
+          <li>
+            General Knowledge: Current events, history, geography, general
+            science.
+          </li>
+        </ul>
+      </div>
+    </section> --> 
+
+     <!-- Recommended Books Section -->
+     <section id="recommended-books" class="py-4" >
+      <div class="container pt-5">
+        <h3 class="display-6 fw-bold text-center mb-5">Recommended Books</h3>
+        <div class="d-flex justify-content-center">
+          <div class="m-3">
+            <img src="book-1 (1).nda.png" class="nda-book">
+            <p class="mb-0 mt-2">Mathematics</p>
+          </div>
+          <div class="m-3">
+            <img src="book-2 (1).nda.png" class="nda-book">
+            <p class="mb-0 mt-2"> English</p>
+          </div>
+          <div class="m-3">
+            <img src="book-3 (1).nda.png" class="nda-book">
+            <p class="mb-0 mt-2">General Knowledge</p>
+          </div>
+          <div class="m-3">
+            <img src="book-4 (1).nda.png" class="nda-book">
+            <p class="mb-0 mt-2">General Ability</p>
+          </div>
+        </div>
+      </div>
+    </section>
+   
+    <!-- FAQ Section -->
+    <section id="faq" class="py-4">
+      <div class="container">
+        <h3 class="section-title">Frequently Asked Questions</h3>
+        <div class="accordion faq" id="faqAccordion">
+          <div class="accordion-item">
+            <h2 class="accordion-header" id="faqHeadingOne">
+              <button
+                class="accordion-button"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#faqCollapseOne"
+                aria-expanded="true"
+                aria-controls="faqCollapseOne"
+              >
+                What is the NDA exam?
+              </button>
+            </h2>
+            <div
+              id="faqCollapseOne"
+              class="accordion-collapse collapse show"
+              aria-labelledby="faqHeadingOne"
+              data-bs-parent="#faqAccordion"
+            >
+              <div class="accordion-body">
+                The National Defence Academy (NDA) exam is an entrance test
+                conducted by the UPSC for admission to the NDA, which trains
+                cadets for the Indian Army, Navy, and Air Force.
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h2 class="accordion-header" id="faqHeadingTwo">
+              <button
+                class="accordion-button collapsed"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#faqCollapseTwo"
+                aria-expanded="false"
+                aria-controls="faqCollapseTwo"
+              >
+                How is the NDA score calculated?
+              </button>
+            </h2>
+            <div
+              id="faqCollapseTwo"
+              class="accordion-collapse collapse"
+              aria-labelledby="faqHeadingTwo"
+              data-bs-parent="#faqAccordion"
+            >
+              <div class="accordion-body">
+                The NDA score is calculated based on the marks obtained in the
+                written exam and the subsequent Interview and Medical tests. The
+                final merit list is prepared considering both written and
+                interview performance.
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h2 class="accordion-header" id="faqHeadingThree">
+              <button
+                class="accordion-button collapsed"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#faqCollapseThree"
+                aria-expanded="false"
+                aria-controls="faqCollapseThree"
+              >
+                What is the age limit for NDA candidates?
+              </button>
+            </h2>
+            <div
+              id="faqCollapseThree"
+              class="accordion-collapse collapse"
+              aria-labelledby="faqHeadingThree"
+              data-bs-parent="#faqAccordion"
+            >
+              <div class="accordion-body">
+                Candidates must be between 16.5 to 19.5 years of age on the
+                first day of the month in which the course is scheduled to
+                begin.   
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h2 class="accordion-header" id="faqHeadingFour">
+              <button
+                class="accordion-button collapsed"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#faqCollapseFour"
+                aria-expanded="false"
+                aria-controls="faqCollapseFour"
+              >
+                Can female candidates apply for the NDA exam?  
+              </button>
+            </h2>
+            <div
+              id="faqCollapseFour"
+              class="accordion-collapse collapse"
+              aria-labelledby="faqHeadingFour"
+              data-bs-parent="#faqAccordion"
+            >
+              <div class="accordion-body">
+                As of now, the NDA exam is only open to male candidates.
+                However, female candidates are encouraged to check the latest
+                notifications from the UPSC for any updates on eligibility
+                criteria.
+              </div>   
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+       <!------------------footer--------------->
+       <footer style="background-color:#dad8d8;">
+        <div class="container">
+           <div class="row">
+            <div class="col-6">
+              <h4 class="px-5 pt-3 mb-0 display-5 fw-bold" style="color: #858585;">Follow Us</h4>
+             <ul class="list-group flex-row px-5 pb-3" style="list-style-type: none;">
+              <li class="list-item pe-2"><i class="fa-brands fa-facebook-f fa-lg"></i> Facebook</li>
+              <li class="list-item px-2"><i class="fa-brands fa-instagram fa-lg"></i> Instagram</li>
+              <li class="list-item px-2"><i class="fa-brands fa-linkedin-in fa-lg"></i> Linkedin</li>
+             </ul>
+              <p class="px-5"> © 2026 CrackExam, All rigths are reserved. </p>
+            </div>
+            <div class="col-6 d-flex align-items-center justify-content-end">
+              <a href="index.html">
+                <img src="logo-no-background.png" style="width: 200px;"></a>
+            </div>
+            </div>
+          </div>
+          <!-- <p class="float-end"><a href="#"><i class="fa-solid fa-angles-up fa-bounce fa-2xl"></i></a></p> -->
+        </div>
+       </footer>
+ <!-- Bootstrap js-->
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>
